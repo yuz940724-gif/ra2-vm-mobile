@@ -1,0 +1,6 @@
+RA2 VM Mobile, modified 2026-12-18. GPL-3.0-or-later.
+Corresponding source and build instructions
+https://github.com/yuz940724-gif/ra2-vm-mobile/tree/e44fe3ca3def92826d038c881efeba8f7d0dff6b
+Upstream RA2 VM, ra2-games/ra2 at fc4dd415628216e21e09e80d233ba228692b12dc.
+Licenses and third-party sources in play/licenses/ and play/third-party/.
+No game program or content is included.
