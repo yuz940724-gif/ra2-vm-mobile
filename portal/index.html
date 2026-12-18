@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d171b">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="RA2 VM 浏览器运行器，支持本机文件和横屏触控。另有第三方在线试玩入口。">
+  <link rel="icon" href="./play/favicon-192.png">
+  <link rel="apple-touch-icon" href="./play/apple-touch-icon.png">
+  <link rel="stylesheet" href="./home.css">
+  <title>RA2 VM · 手机对战入口</title>
+</head>
+<body>
+  <header>
+    <div class="logo"><img src="./play/favicon-192.png" width="38" height="38" alt=""><strong>RA2 <span>VM</span></strong></div>
+    <a class="source" href="https://github.com/yuz940724-gif/ra2-vm-mobile" rel="noopener noreferrer" target="_blank">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <div class="intro">
+      <div class="chart" aria-hidden="true"><div class="radar"></div></div>
+      <div class="eyebrow">SKIRMISH <span>/</span> 01</div>
+      <h1>单机遭遇战</h1>
+      <p class="introtext">手机横屏，和电脑打一局。</p>
+    </div>
+    <div class="list">
+      <section class="route web">
+        <div class="tagline"><span class="tag">第三方网站</span>尤里的复仇 0.88.0</div>
+        <h2>免导入试玩</h2>
+        <p>在对方站内选「使用 CDN 资源」，再进入「单机模式」里的「遭遇战」。首次加载建议用 Wi-Fi。</p>
+        <a class="action" id="online" href="https://web.youlidefuchou.com/" rel="noopener noreferrer external" target="_blank">
+          前往尤里的复仇 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5 M6 5h13v13"/></svg>
+        </a>
+        <div class="domain">web.youlidefuchou.com</div>
+      </section>
+      <section class="route vm">
+        <div class="tagline"><span class="tag">本站运行</span>RA2 VM</div>
+        <h2>使用自己的游戏</h2>
+        <p>首次导入你已有的《红警 2》或《尤里的复仇》文件。下次可复用浏览器缓存。</p>
+        <a class="action" id="local" href="./play/?launch=local&amp;nav-guard=0">
+          启动本地运行器 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h20 M13 3l9 9-9 9"/></svg>
+        </a>
+        <div class="domain">横屏后选择版本和文件</div>
+      </section>
+    </div>
+    <details>
+      <summary>手机上怎么开始对战？<span aria-hidden="true"></span></summary>
+      <div>
+        <p><b>手里没有游戏文件</b>　点「前往尤里的复仇」，在新页面选择 CDN。进入遭遇战后选地图，把一个对手设为电脑，选择难度并开始。外站的资源、速度和可用性由其提供方决定。</p>
+        <p><b>手里有游戏文件</b>　点「启动本地运行器」，横屏后选择版本和文件，选对应版本，再选择自己的压缩包或完整目录。启动后进入单人遭遇战，设置电脑对手。</p>
+        <p><b>旋转屏幕没有反应</b>　关闭手机的竖屏锁定，用系统浏览器重新打开。两个站点各自保存数据，无法共用缓存。清理浏览器数据后可能需要重新导入。</p>
+      </div>
+    </details>
+  </main>
+  <footer><span>非官方运行器 · 不含游戏本体</span><a href="./play/licenses/">开源许可</a></footer>
+</body>
+</html>
